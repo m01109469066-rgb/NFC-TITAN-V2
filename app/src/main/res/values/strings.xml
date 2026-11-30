@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NFC TITAN V2</string>
+    <string name="home">الرئيسية</string>
+    <string name="scan">الفحص</string>
+    <string name="history">السجل</string>
+    <string name="settings">الإعدادات</string>
+    <string name="start_scan">ابدأ الفحص</string>
+    <string name="stop_scan">إيقاف الفحص</string>
+    <string name="nfc_enabled">NFC مفعل</string>
+    <string name="nfc_disabled">NFC غير مفعل</string>
+    <string name="nfc_unsupported">الجهاز لا يدعم NFC</string>
+    <string name="scan_ready">جاهز للفحص</string>
+    <string name="scan_waiting">قرّب البطاقة من الهاتف</string>
+    <string name="scan_success">تمت قراءة البطاقة</string>
+    <string name="scan_failed">تعذرت قراءة البطاقة</string>
+    <string name="tag_id">معرّف البطاقة</string>
+    <string name="technologies">التقنيات</string>
+    <string name="ndef_status">حالة NDEF</string>
+    <string name="records">السجلات</string>
+    <string name="clear_history">مسح السجل</string>
+    <string name="no_history">لا توجد عمليات فحص محفوظة</string>
+    <string name="auto_save">الحفظ التلقائي</string>
+    <string name="animations">الحركات</string>
+    <string name="sound">الصوت</string>
+    <string name="language">اللغة</string>
+    <string name="arabic">العربية</string>
+    <string name="english">English</string>
+</resources>
